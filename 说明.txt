@@ -1,0 +1,6 @@
+来源：具身比赛聊天，2026-12-10 九控件离线识别及四图复测。
+入口 cabinet_controls.py，依赖 cabinet_button_pair.py 与 cabinet_yolo11n_v3_best.pt。
+历史结果：field45 全景 9/9；四图分别 5/5、7/7、7/7、7/7，合计26/26。
+验证范围为 RGB 二维识别与编号；不是九目标深度三维坐标验收。其他斜视样例存在未检出。
+运行：python cabinet_controls.py 输入图片.jpg --weights cabinet_yolo11n_v3_best.pt --output 标注结果.jpg
+依赖：ultralytics、opencv-python、numpy。
